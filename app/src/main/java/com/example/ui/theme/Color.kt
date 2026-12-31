@@ -1,0 +1,58 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Maritime Atlas Navy & Banknote Emerald Palette
+val AtlasNavy = Color(0xFF0C263F)
+val AtlasNavyLight = Color(0xFF173B5E)
+val AtlasNavyContainer = Color(0xFFD4E5F7)
+val AtlasOnNavyContainer = Color(0xFF061B2E)
+
+val BanknoteEmerald = Color(0xFF0D7D5B)
+val BanknoteEmeraldBright = Color(0xFF34D399)
+val BanknoteEmeraldContainer = Color(0xFFD0F3E5)
+val BanknoteOnEmeraldContainer = Color(0xFF033827)
+
+val TravelGold = Color(0xFFC78916)
+val TravelGoldBright = Color(0xFFF3BE4F)
+val TravelGoldContainer = Color(0xFFFCECC8)
+val TravelOnGoldContainer = Color(0xFF422A00)
+
+// Light Neutrals (Warm Alabaster Paper)
+val LightBackground = Color(0xFFF4F3EE)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFE9ECE6)
+val LightSurfaceContainerLow = Color(0xFFF9F8F5)
+val LightSurfaceContainer = Color(0xFFEEEFE9)
+val LightSurfaceContainerHigh = Color(0xFFE4E7DF)
+val LightOnBackground = Color(0xFF101C26)
+val LightOnSurface = Color(0xFF101C26)
+val LightOnSurfaceVariant = Color(0xFF4D5D6B)
+val LightOutline = Color(0xFF7D8B97)
+val LightOutlineVariant = Color(0xFFD3D9D4)
+
+// Dark Neutrals (Deep Midnight Ocean)
+val DarkBackground = Color(0xFF08121C)
+val DarkSurface = Color(0xFF101F2E)
+val DarkSurfaceVariant = Color(0xFF1A2D40)
+val DarkSurfaceContainerLow = Color(0xFF0D1A27)
+val DarkSurfaceContainer = Color(0xFF142536)
+val DarkSurfaceContainerHigh = Color(0xFF1C3147)
+val DarkPrimary = Color(0xFF7DC4FA)
+val DarkOnPrimary = Color(0xFF062038)
+val DarkPrimaryContainer = Color(0xFF153D61)
+val DarkOnPrimaryContainer = Color(0xFFD6ECFF)
+val DarkSecondaryContainer = Color(0xFF0B4A36)
+val DarkOnSecondaryContainer = Color(0xFFA7F3D0)
+val DarkTertiaryContainer = Color(0xFF573A00)
+val DarkOnTertiaryContainer = Color(0xFFFFDF99)
+val DarkOnBackground = Color(0xFFECF2F8)
+val DarkOnSurface = Color(0xFFECF2F8)
+val DarkOnSurfaceVariant = Color(0xFF9FB0C2)
+val DarkOutline = Color(0xFF6B7E90)
+val DarkOutlineVariant = Color(0xFF23374B)
+
+val ErrorLight = Color(0xFFBA1A1A)
+val ErrorContainerLight = Color(0xFFFFDAD6)
+val ErrorDark = Color(0xFFFFB4AB)
+val ErrorContainerDark = Color(0xFF93000A)

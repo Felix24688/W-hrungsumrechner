@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Cash International</string>
+    <string name="in_app_title">WOrLdBEReiser Währung</string>
+    <string name="in_app_subtitle">Cash International</string>
+
+    <!-- Navigation -->
+    <string name="nav_converter">Umrechner</string>
+    <string name="nav_favorites">Favoriten</string>
+    <string name="nav_currencies">Währungen</string>
+
+    <!-- Status & Sync -->
+    <string name="status_live">Live</string>
+    <string name="status_offline">Offline-Modus</string>
+    <string name="status_updating">Aktualisiere…</string>
+    <string name="status_auto_sync_hint">Auto-Update bei Internet aktiv</string>
+    <string name="action_refresh">Kurse aktualisieren</string>
+    <string name="action_swap">Währungen tauschen</string>
+    <string name="action_copy_result">Betrag kopieren</string>
+    <string name="action_clear">Eingabe löschen</string>
+    <string name="action_backspace">Letzte Ziffer löschen</string>
+    <string name="action_triple_zero">Drei Nullen anhängen (000)</string>
+    <string name="copied_snackbar">Betrag kopiert: %1$s</string>
+    <string name="rates_updated_snackbar">Wechselkurse aktuell geladen</string>
+    <string name="rates_offline_snackbar">Offline-Modus: Gespeicherte Kurse aktiv</string>
+
+    <!-- Converter -->
+    <string name="label_from_currency">Ausgangswährung</string>
+    <string name="label_to_currency">Zielwährung</string>
+    <string name="label_quick_favorites">Schnellwahl Favoriten</string>
+    <string name="label_select_currency">Währung wählen</string>
+    <string name="label_high_magnitude_tip">Tipp: Nutze 000 für hohe Beträge</string>
+    <string name="cd_select_from_currency">Ausgangswährung ändern</string>
+    <string name="cd_select_to_currency">Zielwährung ändern</string>
+    <string name="cd_toggle_favorite">Als Favorit markieren</string>
+    <string name="cd_remove_favorite">Aus Favoriten entfernen</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_header_title">Deine Favoriten</string>
+    <string name="favorites_header_subtitle">Alle Lieblingswährungen auf einen Blick</string>
+    <string name="favorites_empty_title">Noch keine Favoriten</string>
+    <string name="favorites_empty_desc">Markiere häufig genutzte Reisewährungen mit einem Stern für den schnellen Zugriff.</string>
+    <string name="favorites_add_action">Währung hinzufügen</string>
+    <string name="favorites_base_amount_label">Basisbetrag</string>
+
+    <!-- Currencies / Directory Screen -->
+    <string name="currencies_search_placeholder">Währung, Land oder Kürzel suchen…</string>
+    <string name="filter_all">Alle</string>
+    <string name="filter_favorites">Favoriten</string>
+    <string name="filter_high_value">000-Währungen</string>
+    <string name="filter_europe">Europa</string>
+    <string name="filter_asia">Asien</string>
+    <string name="filter_americas">Amerika</string>
+    <string name="filter_other">Welt</string>
+    <string name="offline_panel_title">Offline-Modus &amp; Updates</string>
+    <string name="offline_toggle_label">Offline-Modus manuell aktivieren</string>
+    <string name="offline_toggle_desc">Nutzt nur lokal gespeicherte Wechselkurse ohne mobile Daten.</string>
+    <string name="auto_update_label">Automatisches Update bei Verbindung</string>
+    <string name="auto_update_desc">Aktualisiert Kurse automatisch, sobald Internet verfügbar ist.</string>
+    <string name="last_update_label">Stand: %1$s</string>
+    <string name="last_update_bundled">Offline-Basiskurse gespeichert</string>
+    <string name="no_search_results">Keine passende Währung gefunden</string>
+    <string name="cd_clear_search">Suche leeren</string>
+    <string name="cd_close_sheet">Schließen</string>
+
+    <!-- Favorite Sorting -->
+    <string name="action_sort_favorites">Sortieren</string>
+    <string name="action_done_sorting">Fertig</string>
+    <string name="cd_move_favorite_up">Nach oben verschieben</string>
+    <string name="cd_move_favorite_down">Nach unten verschieben</string>
+    <string name="favorites_sort_hint">Verschiebe deine Favoriten mit den Pfeilen – die Reihenfolge gilt auch in der Schnellwahl.</string>
+
+    <!-- Historical EUR Chart -->
+    <string name="history_chart_title">Kursverlauf gegen Euro</string>
+    <string name="history_loading">Lade historischen Kursverlauf…</string>
+    <string name="history_offline_unavailable">Im Offline-Modus sind für diesen Zeitraum noch keine Verlaufsdaten gespeichert.</string>
+    <string name="history_source_cached">Gespeichert (%1$s)</string>
+    <string name="cd_history_forecast">Zukunftstrend und 6-Monats-Prognose anzeigen</string>
+    <string name="forecast_source_label">Trendmodell</string>
+</resources>
